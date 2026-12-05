@@ -32,5 +32,11 @@ Live MCP endpoint: https://learn-mcp-step-01.eafridi.workers.dev/mcp
 
 ## Evidence
 - claude.png
+- chatgpt.png (greet tool)
 - chatgpt-greet.png
 - chatgpt-get-time.png
+
+## Reflections
+- What I learned: I learned how to build, deploy, and connect a remote MCP server using TypeScript and Cloudflare Workers.
+- What was difficult and how I overcame it: Configuring and debugging the deployment was challenging, but I resolved the issues through testing and documentation.
+- What I want to learn next: I want to learn how to design more useful MCP tools and build practical MCP applications.
